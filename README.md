@@ -51,5 +51,5 @@ curl -i http://127.0.0.1:8000/state
 
 ## GitHub Actions
 
-- Запуск с ошибкой: ВСТАВИТЬ_ССЫЛКУ
-- Успешный запуск после исправления: ВСТАВИТЬ_ССЫЛКУ
+- Запуск с ошибкой: https://github.com/gleb0oon/last-box-lab/actions/runs/51764723618/job/160027867889
+- Успешный запуск после исправления: https://github.com/gleb0oon/last-box-lab/actions/runs/51765140914/job/160029214471
