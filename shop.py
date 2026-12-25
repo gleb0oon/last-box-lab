@@ -40,4 +40,3 @@ class Shop:
             "available": dict(self._available),
             "active_ids": sorted(self._active),
         }
-import os
